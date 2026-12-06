@@ -3,16 +3,17 @@
 # Tiedeyez
 
 <!-- plugins:start -->
-Plugins, themes, and small quiet things for [Omarchy](https://omarchy.org). All six are listed on the [Omarchy plugin marketplace](https://omarchyplugins.com/), and every repo ships a `DISCLOSURE.md` saying what it reads, writes and runs.
+Plugins, themes, and small quiet things for [Omarchy](https://omarchy.org). All seven are listed on the [Omarchy plugin marketplace](https://omarchyplugins.com/), and every repo ships a `DISCLOSURE.md` saying what it reads, writes and runs.
 
 | | Plugin | What it is | Latest |
 | --- | --- | --- | --- |
-| 01 | **[Omatree](https://github.com/Tiedeyez/omatree)** | A living bonsai on your Omarchy bar, grown from a seed unique to your machine. Prune it by hand, graft a friend's cutting. No two alike. | [v1.6.0](https://github.com/Tiedeyez/omatree/releases/tag/v1.6.0) |
-| 02 | **[Omacube](https://github.com/Tiedeyez/omacube)** | Your Omarchy desktop as a 3x3 puzzle cube: an endless stack of legal cube states in your theme's colours that rolls as you switch workspaces. | [v0.5.0](https://github.com/Tiedeyez/omacube/releases/tag/v0.5.0) |
-| 03 | **[Tidal Falls](https://github.com/Tiedeyez/tidal)** | A 16-bit waterfall for your Omarchy desktop. The top bar is the brink, and the wordmark rises from the water. | [v1.1.0](https://github.com/Tiedeyez/tidal/releases/tag/v1.1.0) |
-| 04 | **[OmaLvL](https://github.com/Tiedeyez/omalvl)** | Level up by using your Omarchy machine: 17 skills in six areas, a Rice rating, theme seasons and quests that teach Omarchy and Linux. Pixel art in your theme's colours. | [v1.0.10](https://github.com/Tiedeyez/omalvl/releases/tag/v1.0.10) |
+| 01 | **[Omatree](https://github.com/Tiedeyez/omatree)** | A living bonsai on your Omarchy bar, grown from a seed unique to your machine. Prune it by hand, graft a friend's cutting. No two alike. | [v1.6.1](https://github.com/Tiedeyez/omatree/releases/tag/v1.6.1) |
+| 02 | **[Omacube](https://github.com/Tiedeyez/omacube)** | Your Omarchy desktop as a 3x3 puzzle cube: an endless stack of legal cube states in your theme's colours that rolls as you switch workspaces. | [v0.5.1](https://github.com/Tiedeyez/omacube/releases/tag/v0.5.1) |
+| 03 | **[Tidal Falls](https://github.com/Tiedeyez/tidal)** | A 16-bit waterfall for your Omarchy desktop. The top bar is the brink, and the wordmark rises from the water. | [v1.1.1](https://github.com/Tiedeyez/tidal/releases/tag/v1.1.1) |
+| 04 | **[OmaLvL](https://github.com/Tiedeyez/omalvl)** | Level up by using your Omarchy machine: 17 skills in six areas, a Rice rating, theme seasons and quests that teach Omarchy and Linux. Pixel art in your theme's colours. | [v1.0.11](https://github.com/Tiedeyez/omalvl/releases/tag/v1.0.11) |
 | 05 | **[Halo Player](https://github.com/Tiedeyez/halo)** | CymtX: music you can see. A native music player for Omarchy that turns every song into a mandala of pixel sand and mixes your library like a DJ would. Formerly Halo. | [v1.2.0](https://github.com/Tiedeyez/cymtx/releases/tag/v1.2.0) |
 | 06 | **[OmAiry](https://github.com/Tiedeyez/omairy)** | A small winged Omarchy mark that lives on your desktop and teaches you Omarchy keybindings. | [v1.0.1](https://github.com/Tiedeyez/omairy/releases/tag/v1.0.1) |
+| 07 | **[Omabench](https://github.com/Tiedeyez/omabench)** | A personal project management suite for Omarchy: pixel-styled, theme-following, keyboard-first, with an inbox for the decisions your coding agents need from you. Stdlib Python, local only. | [v0.3.2](https://github.com/Tiedeyez/omabench/releases/tag/v0.3.2) |
 
 Install any of them with one command, for example:
 
