@@ -3,7 +3,7 @@
 # Tiedeyez
 
 <!-- plugins:start -->
-Plugins, themes, and small quiet things for [Omarchy](https://omarchy.org). All seven are listed on the [Omarchy plugin marketplace](https://omarchyplugins.com/), and every repo ships a `DISCLOSURE.md` saying what it reads, writes and runs.
+Plugins, themes, and small quiet things for [Omarchy](https://omarchy.org). All eight are listed on the [Omarchy plugin marketplace](https://omarchyplugins.com/), and every repo ships a `DISCLOSURE.md` saying what it reads, writes and runs.
 
 | | Plugin | What it is | Latest |
 | --- | --- | --- | --- |
@@ -14,6 +14,7 @@ Plugins, themes, and small quiet things for [Omarchy](https://omarchy.org). All 
 | 05 | **[Halo Player](https://github.com/Tiedeyez/halo)** | CymtX: music you can see. A native music player for Omarchy that turns every song into a mandala of pixel sand and mixes your library like a DJ would. Formerly Halo. | [v1.3.2](https://github.com/Tiedeyez/cymtx/releases/tag/v1.3.2) |
 | 06 | **[OmAiry](https://github.com/Tiedeyez/omairy)** | A small winged Omarchy mark that lives on your desktop and teaches you Omarchy keybindings. | [v1.0.1](https://github.com/Tiedeyez/omairy/releases/tag/v1.0.1) |
 | 07 | **[Omabench](https://github.com/Tiedeyez/omabench)** | A personal project management suite for Omarchy: pixel-styled, theme-following, keyboard-first, with an inbox for the decisions your coding agents need from you. Stdlib Python, local only. | [v0.3.2](https://github.com/Tiedeyez/omabench/releases/tag/v0.3.2) |
+| 08 | **[Blotter FX](https://github.com/Tiedeyez/omarchy-blotter-fx)** | Blotter FX for Omarchy: a breathing blacklight glow under every window and a torn-off blotter grid inside each one. Companion to the Blotter theme. | [v1.0.2](https://github.com/Tiedeyez/omarchy-blotter-fx/releases/tag/v1.0.2) |
 
 Install any of them with one command, for example:
 
