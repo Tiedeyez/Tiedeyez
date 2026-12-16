@@ -29,7 +29,7 @@ More, with a live theme switcher, at **[tiedeyez.dev](https://tiedeyez.dev)**.
 
 | | Theme | What it is | Latest |
 | --- | --- | --- | --- |
-| 01 | **[Blotter](https://github.com/Tiedeyez/omarchy-blotter-theme)** | Your Omarchy desktop on a sheet of blotter, under a blacklight: a swirling UV Omarchy logo with a smiling sun, spinning LSD molecules, torn corners and squares that turn. Its companion plugin **[Blotter FX](https://github.com/Tiedeyez/omarchy-blotter-fx)** lights every window from underneath and tears each one off the sheet. | [v1.0.0](https://github.com/Tiedeyez/omarchy-blotter-theme/releases/tag/v1.0.0) |
+| 01 | **[Blotter](https://github.com/Tiedeyez/omarchy-blotter-theme)** | Your Omarchy desktop on a sheet of blotter, under a blacklight: a swirling UV Omarchy logo with a smiling sun, spinning LSD molecules, torn corners and squares that turn. Its companion plugin **[Blotter](https://omarchyplugins.com/plugin.html?id=tiedeyez.blotterfx)** lights every window from underneath, tears each one off the sheet, and carries a lighter copy of the theme. | [v1.0.0](https://github.com/Tiedeyez/omarchy-blotter-theme/releases/tag/v1.0.0) |
 
 ```bash
 omarchy theme install https://github.com/Tiedeyez/omarchy-blotter-theme
